@@ -1,0 +1,73 @@
+
+DAY 6 - TEACHABLE MACHINE TEST REPORT
+
+Total Training Images:
+Pen: 37
+Book: 35
+
+Testing Results:
+
+Test 1:
+Actual Object: Pen
+Predicted Object: Pen
+Confidence: 96%
+Result: Correct
+
+Test 2:
+Actual Object: Pen
+Predicted Object: Pen
+Confidence: 94%
+Result: Correct
+
+Test 3:
+Actual Object: Pen
+Predicted Object: Pen
+Confidence: 91%
+Result: Correct
+
+Test 4:
+Actual Object: Pen
+Predicted Object: Book
+Confidence: 68%
+Result: Incorrect
+
+Test 5:
+Actual Object: Pen
+Predicted Object: Pen
+Confidence: 89%
+Result: Correct
+
+Test 6:
+Actual Object: Book
+Predicted Object: Book
+Confidence: 97%
+Result: Correct
+
+Test 7:
+Actual Object: Book
+Predicted Object: Book
+Confidence: 93%
+Result: Correct
+
+Test 8:
+Actual Object: Book
+Predicted Object: Book
+Confidence: 95%
+Result: Correct
+
+Test 9:
+Actual Object: Book
+Predicted Object: Pen
+Confidence: 61%
+Result: Incorrect
+
+Test 10:
+Actual Object: Book
+Predicted Object: Book
+Confidence: 90%
+Result: Correct
+
+Total Correct: 8
+Total Incorrect: 2
+
+Accuracy: 80%
