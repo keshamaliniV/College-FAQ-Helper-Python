@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College FAQ Helper</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='day8(style).css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>College FAQ Helper</h1>
+
+        <form method="POST">
+
+            <input
+                type="text"
+                name="question"
+                placeholder="Your question"
+                required
+            >
+
+            <button type="submit">Ask</button>
+
+        </form>
+
+        {% if question %}
+            <div class="reply">
+                <h3>You asked:</h3>
+                <p>{{ question }}</p>
+            </div>
+        {% endif %}
+
+    </div>
+
+</body>
+</html>
